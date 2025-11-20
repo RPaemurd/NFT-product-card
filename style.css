@@ -1,0 +1,96 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    height: 100vh;
+    background-color: hsl(217, 54%, 11%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Outfit;
+}
+
+.white{
+    color: hsl(0, 0%, 100%)
+}
+.soft-blue{
+    color: hsla(215, 52%, 70%, 0.555);
+    font-size: 15px;
+}
+.cyan{
+    color: hsl(178, 100%, 50%);
+}
+.text-centr{
+    text-align: center;
+}
+
+
+.card-container{ 
+    width: 300px;
+    height: 520px;
+    background-color: hsl(216, 50%, 16%);
+    border-radius: 20px;
+    padding: 18px;
+    box-shadow: 0px 5px 10px 5px hsl(215, 51%, 70%);
+}
+.top-container img{
+    width: 100%;
+    border-radius: 10px;
+}
+.top-section{
+    margin-top: 15px;
+    height: 90px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.header{
+    font-size: 17px;
+}
+
+.bottom-numbers{
+    height: 50px;  
+    display: flex;
+    justify-content:space-between;
+    align-items: flex-end;
+    border-bottom: 1px solid hsl(215, 32%, 27%);
+}
+.etherum img{
+    width: 9px;
+    height: 15px;
+}
+
+.etherum,
+.clock{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+.bottom-numbers p{
+    font-size: 13px;
+}
+
+.bottom-data{
+    height: 40px;
+    margin-top: 5px;
+    gap: 15px;
+    display: flex;
+    align-items: flex-end;
+}
+.bottom-data img{
+    width: 30px;
+    height: 30px;
+    border: 2px solid aliceblue;
+    border-radius: 50px;
+}
+.bottom-data p{
+    margin-bottom: 7px;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
